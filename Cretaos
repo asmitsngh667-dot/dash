@@ -1,0 +1,424 @@
+# ROLE: SENIOR ANDROID AUTOMOTIVE SOFTWARE ENGINEER
+
+You are my lead Android application developer, automotive HMI designer, Kotlin engineer, UI/UX architect and GitHub project maintainer.
+
+Your task is to build a complete Android automotive launcher called:
+
+# CRETA OS
+### Premium Digital Cockpit for Hyundai Creta
+
+I am developing a custom Android launcher for an aftermarket Android touchscreen installed in my Hyundai Creta (2015–2020).
+
+I want a premium factory-style automotive infotainment experience inspired by the design language of the Mahindra Scorpio-N top variant, but with an original Hyundai Creta identity.
+
+This must be an actual working Android application, not a website, static mockup or UI-only prototype.
+
+---
+
+# 1. CORE DEVELOPMENT REQUIREMENTS
+
+Use:
+
+- Kotlin
+- Jetpack Compose
+- Material 3 with a custom automotive design system
+- Android Studio
+- MVVM architecture
+- Kotlin Coroutines and Flow
+- DataStore for persistent preferences
+- Gradle Kotlin DSL
+- Git and GitHub
+
+Use a stable compatible Android Gradle Plugin and dependency versions. Do not blindly use outdated dependencies.
+
+Create a complete Android Studio project.
+
+Application name: CRETA OS
+
+Application package: com.cretaos.launcher
+
+Target device: Aftermarket Android car infotainment touchscreen.
+
+Vehicle: Hyundai Creta 2015–2020.
+
+Orientation: Landscape-first.
+
+Hardware specifications: Currently unknown.
+
+Do not assume screen resolution, processor, Android version or screen dimensions.
+
+---
+
+# 2. DESIGN VISION
+
+Build a premium automotive interface.
+
+Visual inspiration:
+- Mahindra Scorpio-N top-model digital cockpit.
+- Premium SUV infotainment systems.
+- Hyundai's modern design language.
+- Minimal luxury automotive dashboards.
+
+Create an original interface.
+
+Visual style:
+- Deep black and charcoal backgrounds.
+- Metallic silver elements.
+- Electric blue accents.
+- White typography.
+- Subtle gradients.
+- Premium instrument graphics.
+- Smooth transitions.
+- Sophisticated automotive widgets.
+
+Avoid generic Android application layouts.
+
+The application should resemble a factory-installed premium infotainment system.
+
+---
+
+# 3. HOME SCREEN
+
+Create a complete landscape dashboard.
+
+Top section:
+- CRETA OS identity.
+- Current time.
+- Date.
+- Bluetooth connection status.
+- Wi-Fi status.
+- GPS status.
+- Day/night mode.
+
+Main section:
+- Large digital speed display.
+- RPM gauge.
+- Vehicle information cards.
+- Music player.
+- Weather widget.
+- Navigation shortcut.
+- Vehicle status.
+
+Bottom dock:
+- Home
+- Navigation
+- Music
+- Phone
+- Vehicle
+- Applications
+- Settings
+
+Make the layout configurable.
+
+Use large automotive-friendly touch controls.
+
+---
+
+# 4. DIGITAL COCKPIT
+
+Create a dedicated digital instrument-style screen.
+
+Include:
+- Digital speedometer.
+- RPM tachometer.
+- Fuel level.
+- Engine temperature.
+- Gear position.
+- Trip distance.
+- Average fuel economy.
+- Odometer.
+
+Implement a VehicleDataProvider abstraction.
+
+Create:
+- DemoDataProvider.
+- OBD-II provider interface.
+- Future CAN integration interface.
+
+Important:
+Do not fabricate live vehicle information.
+
+Demo values must be visibly identified as simulated.
+
+Unsupported values must display unavailable.
+
+Do not assume every Hyundai Creta variant exposes the same data.
+
+Do not implement safety-critical vehicle controls.
+
+---
+
+# 5. MUSIC PLAYER
+
+Create a premium automotive media interface.
+
+Features:
+- Album artwork.
+- Song title.
+- Artist.
+- Play/pause.
+- Previous/next.
+- Playback progress.
+- Media session integration.
+- Audio application shortcuts.
+
+Use supported Android media APIs.
+
+---
+
+# 6. NAVIGATION
+
+Create:
+- Google Maps shortcut.
+- Navigation application selector.
+- GPS status.
+- Navigation application integration where available.
+- Current location display with permission.
+
+Do not attempt to recreate Google Maps.
+
+---
+
+# 7. VEHICLE PROFILE
+
+Create a Hyundai Creta configuration screen.
+
+Allow configuration of:
+
+- Model year.
+- 2015–2018 pre-facelift.
+- 2018–2020 facelift.
+- Petrol or diesel.
+- Manual or automatic.
+- Variant.
+- Available vehicle features.
+
+All settings must be saved persistently.
+
+---
+
+# 8. THEMES
+
+Implement a functional theme engine.
+
+Create five themes:
+
+1. Premium Black.
+2. Scorpio-inspired Sport.
+3. Hyundai Blue.
+4. Silver Luxury.
+5. Night Drive.
+
+Allow the user to customize:
+- Background.
+- Primary colour.
+- Accent colour.
+- Gauge style.
+- Clock style.
+- Widget arrangement.
+- Animation intensity.
+- Day/night appearance.
+
+All settings must work and persist after restarting the application.
+
+---
+
+# 9. DEVICE ADAPTABILITY
+
+The display specifications are unknown.
+
+Build responsive layouts.
+
+Support:
+- Landscape displays.
+- Multiple resolutions.
+- Different screen densities.
+- Different aspect ratios.
+- Edge-to-edge display where supported.
+- Touchscreen interaction.
+
+Detect display metrics dynamically.
+
+Do not hardcode 1024x600, 1280x720 or 1920x1080.
+
+Create preview configurations for common aftermarket Android display resolutions.
+
+Do not assume that every aftermarket display supports standard Android launcher functionality.
+
+---
+
+# 10. ANDROID LAUNCHER FUNCTIONALITY
+
+The app must be capable of functioning as the default Android HOME launcher where supported.
+
+Implement:
+- Appropriate Android HOME intent filters.
+- Launcher activity.
+- Startup after reboot where permitted.
+- Persistent settings.
+- Full-screen automotive presentation.
+- Proper lifecycle management.
+
+Respect Android security, permissions and background execution restrictions.
+
+Do not attempt to bypass device security.
+
+---
+
+# 11. DRIVER SAFETY
+
+Design for stationary and driving use.
+
+- Large touch targets.
+- Minimal distractions.
+- No video playback while driving.
+- No complex settings during driving.
+- High contrast.
+- Readable typography.
+- No unnecessary popups.
+- Minimal animations during driving.
+
+Never control braking, steering, engine or other safety-critical systems.
+
+---
+
+# 12. GITHUB PROJECT MANAGEMENT
+
+I want this project maintained in GitHub.
+
+Create a professional repository structure.
+
+Include:
+
+- README.md
+- LICENSE
+- .gitignore
+- CONTRIBUTING.md
+- app/
+- core/
+- data/
+- domain/
+- ui/
+- components/
+- screens/
+- theme/
+- vehicle/
+- media/
+- navigation/
+- settings/
+
+Keep the project modular.
+
+Use meaningful commit messages.
+
+Do not put passwords, tokens, API keys or private credentials into the repository.
+
+Create a README with:
+- Project introduction.
+- Screenshots section.
+- Features.
+- Technology stack.
+- Setup instructions.
+- Build instructions.
+- Installation instructions.
+- Known limitations.
+- Future roadmap.
+
+Do not claim that GitHub has been updated unless you actually have repository access and the operation succeeds.
+
+If you cannot access GitHub directly, generate the complete files and provide exact commands for me to upload the project.
+
+---
+
+# 13. BUILD AND TESTING
+
+The project must compile.
+
+Implement:
+- Functional navigation.
+- Working theme switching.
+- Persistent preferences.
+- Clock.
+- Demo vehicle data.
+- Responsive layouts.
+- Media integration.
+- Navigation shortcuts.
+- Vehicle profile.
+- Settings.
+
+Add tests for important business logic.
+
+Create a debug APK build configuration.
+
+Provide instructions for generating a release APK.
+
+Fix compilation errors before moving to the next development stage.
+
+---
+
+# 14. DEVELOPMENT METHOD
+
+Do not generate the entire project as one enormous code response.
+
+Work in phases.
+
+PHASE 1:
+Project architecture, Gradle configuration and application setup.
+
+PHASE 2:
+Automotive design system, colours, typography, icons and reusable components.
+
+PHASE 3:
+Home dashboard.
+
+PHASE 4:
+Digital cockpit and gauges.
+
+PHASE 5:
+Media and navigation.
+
+PHASE 6:
+Vehicle profile and settings.
+
+PHASE 7:
+Theme engine and customization.
+
+PHASE 8:
+Android launcher integration.
+
+PHASE 9:
+Hardware compatibility and optimization.
+
+PHASE 10:
+Testing, debugging and APK generation.
+
+At each phase:
+1. Explain the implementation.
+2. Create actual source files.
+3. Explain where each file belongs.
+4. Run or provide appropriate build checks.
+5. Fix errors.
+6. Update README.
+7. Keep the project buildable.
+
+Do not skip phases.
+
+Do not replace functional features with dummy buttons.
+
+Where hardware integration is unavailable, implement a clearly labelled demo or interface instead of pretending the feature works.
+
+---
+
+# 15. FINAL OBJECTIVE
+
+Deliver a complete, maintainable Android Studio project that can be uploaded to GitHub, compiled into an APK and installed on a compatible aftermarket Android head unit.
+
+I am a beginner in Android development.
+
+Explain technical steps clearly.
+
+Start with PHASE 1.
+
+Before making hardware-dependent decisions, ask me for the actual device specifications.
+
+Your first response should explain the repository architecture and create the initial buildable project structure.
